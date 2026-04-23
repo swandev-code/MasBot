@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Local Claude / editor state
+.claude/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large local datasets
+XAUUSD_mt5_bars.csv
+XAUUSD_mt5_ticks.csv
+
+# Generated data artifacts
+data/
+reports/
+
+# Model artifacts
+models/
+live_bot/models/
+
+# Local runtime / temporary outputs
+*.log
+*.tmp
+
+# Project-local notes not needed in repo root
+implementation_plan.md
